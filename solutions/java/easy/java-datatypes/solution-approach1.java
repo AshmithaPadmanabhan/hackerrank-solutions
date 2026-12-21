@@ -7,6 +7,11 @@
 // Language    java
 // Status      Accepted
 // Submitted   2026-12-21, 12:02 p.m.
+// Technique   range-check-exception-handling
+// Time        O(T)
+// Space       O(1)
+// Insight     The solution uses a try-catch block to identify inputs exceeding the capacity of a 64-bit long, while sequential conditional checks verify if the value fits within smaller signed integer primitive ranges.
+// Pitfalls    (1) Failing to use the 'L' suffix for long literals in range comparisons can cause incorrect evaluation due to integer overflow.  (2) Assuming the input will always fit in a long, which ignores the requirement to handle arbitrarily large numbers that trigger an InputMismatchException.  (3) Printing the data types in the wrong order, as the problem explicitly requires ordering by size.
 // ──────────────────────────────────────────────────
 
 import java.util.*;
