@@ -7,6 +7,12 @@
 -- Language    db2
 -- Status      Accepted
 -- Submitted   2026-12-21, 12:09 p.m.
+-- Technique   distinct-filter-with-modulo
+-- Time        O(N)
+-- Space       O(N)
+-- Insight     The query retrieves unique city names by applying a modulo operator to the ID column and filtering for even values.
+-- Interview   Before: "How would you filter for even IDs and remove duplicates?" After: "I use the MOD function to check for even IDs and the DISTINCT keyword to ensure unique results, resulting in O(N) time complexity to scan the table."
+-- Pitfalls    (1) Failing to use the DISTINCT keyword results in duplicate city names if multiple stations share the same city name.  (2) Using an incorrect modulo divisor or operator syntax will cause a syntax error in DB2.
 -- ──────────────────────────────────────────────────
 
 
