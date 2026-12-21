@@ -7,6 +7,12 @@
 // Language    java
 // Status      Accepted
 // Submitted   2026-12-21, 11:59 a.m.
+// Technique   manual-string-padding-and-digit-counting
+// Time        O(1)
+// Space       O(1)
+// Insight     The implementation manually calculates string length and integer digit count to apply padding logic instead of using standard printf format specifiers.
+// Interview   Before: "How would you format this output?" After: "I would use printf with flags like %-15s and %03d for O(1) time and space, though this manual approach handles the three-digit requirement by counting digits via modulo arithmetic."
+// Pitfalls    (1) The manual digit counting logic fails for the integer 0 because the while loop condition x1 > 0 skips it.  (2) The manual padding logic assumes the input string length is always less than 15, which may cause negative loop iterations if violated.  (3) The logic uses println inside the loop, which may cause formatting issues if the output requirements change to require specific line endings.
 // ──────────────────────────────────────────────────
 
 import java.util.Scanner;
