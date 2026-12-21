@@ -7,6 +7,12 @@
 -- Language    db2
 -- Status      Accepted
 -- Submitted   2026-12-21, 12:08 p.m.
+-- Technique   simple-select-projection
+-- Time        O(N)
+-- Space       O(N)
+-- Insight     The query retrieves all rows from the STATION table by projecting only the CITY and STATE columns.
+-- Interview   Before: "I need to filter the station data." After: "The query performs a full table scan with O(N) time complexity to retrieve all city and state pairs from the STATION table."
+-- Pitfalls    (1) Selecting columns not present in the STATION table schema will cause a compilation error.  (2) Omitting the required columns CITY or STATE results in an incorrect output format.
 -- ──────────────────────────────────────────────────
 
 
