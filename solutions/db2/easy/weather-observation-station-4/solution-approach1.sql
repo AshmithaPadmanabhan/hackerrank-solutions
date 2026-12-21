@@ -7,6 +7,12 @@
 -- Language    db2
 -- Status      Accepted
 -- Submitted   2026-12-21, 12:10 p.m.
+-- Technique   aggregate-difference-calculation
+-- Time        O(N)
+-- Space       O(1)
+-- Insight     The query calculates the difference between the total count of city entries and the count of unique city entries by subtracting the result of two aggregate functions.
+-- Interview   Before: "How would you find the number of duplicate city names in the table?" After: "I would subtract the count of distinct cities from the total count of cities, resulting in an O(N) time complexity where N is the number of rows in the station table."
+-- Pitfalls    (1) Failing to use the DISTINCT keyword results in a count of zero rather than the number of duplicate entries.  (2) Assuming the count of distinct cities is equivalent to the total count ignores the presence of duplicate city names in the dataset.
 -- ──────────────────────────────────────────────────
 
 
