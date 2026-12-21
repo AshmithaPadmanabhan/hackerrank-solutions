@@ -7,6 +7,12 @@
 // Language    java
 // Status      Accepted
 // Submitted   2026-12-21, 11:57 a.m.
+// Technique   scanner-sequential-input-reading
+// Time        O(1)
+// Space       O(1)
+// Insight     The implementation utilizes the Scanner class to sequentially extract three integer tokens from the standard input stream and prints each on a new line.
+// Interview   Before: "How do you handle multiple lines of input in Java?" After: "You can use the Scanner class to read tokens sequentially. This approach runs in O(1) time and O(1) space, effectively processing the three required integers from stdin as specified in the problem constraints."
+// Pitfalls    (1) Failing to account for the exact number of integers required by the problem statement.  (2) Using nextLine instead of nextInt, which may cause issues with trailing newline characters in the input buffer.
 // ──────────────────────────────────────────────────
 
 import java.util.*;
