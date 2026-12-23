@@ -7,6 +7,12 @@
 -- Language    db2
 -- Status      Accepted
 -- Submitted   2026-12-23, 09:09 p.m.
+-- Technique   string-replacement-aggregation
+-- Time        O(N)
+-- Space       O(1)
+-- Insight     The query calculates the difference between the actual average salary and the average salary computed after removing all '0' characters from the string representation of each salary.
+-- Interview   Before: "How would you calculate the difference between two averages where one involves a data transformation?" After: "I cast the salary to a string, use REPLACE to strip zeros, then cast back to double for the average. This O(N) approach handles the transformation efficiently while ensuring precision for the final CEIL rounding."
+-- Pitfalls    (1) Failing to cast the salary to a string before applying the REPLACE function.  (2) Neglecting to cast the result of the REPLACE function back to a numeric type before calculating the average.  (3) Rounding the individual averages instead of rounding the final difference as required by the problem statement.
 -- ──────────────────────────────────────────────────
 
 
