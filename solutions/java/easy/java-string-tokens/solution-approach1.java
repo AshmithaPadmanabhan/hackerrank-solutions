@@ -7,6 +7,12 @@
 // Language    java
 // Status      Accepted
 // Submitted   2026-12-25, 08:53 p.m.
+// Technique   regex-based-string-split
+// Time        O(N)
+// Space       O(N)
+// Insight     The implementation uses a regular expression to identify delimiters consisting of one or more non-alphabetic characters, effectively isolating contiguous sequences of English letters as tokens.
+// Interview   Before: "I would iterate through the string character by character to build tokens." After: "Using String.split with the regex [ !,?._'@]+ is more efficient, achieving O(N) time complexity while correctly handling multiple consecutive delimiters and leading or trailing whitespace after trimming."
+// Pitfalls    (1) Failing to handle empty input strings, which causes the split method to return an array containing an empty string instead of zero tokens.  (2) Neglecting to trim the input string, which results in an empty token at the start of the array if the input begins with a delimiter.  (3) Misinterpreting the regex delimiter, which must include all specified non-alphabetic characters to correctly isolate tokens.
 // ──────────────────────────────────────────────────
 
 import java.io.*;
