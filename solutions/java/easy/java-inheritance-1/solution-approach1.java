@@ -7,6 +7,12 @@
 // Language    java
 // Status      Accepted
 // Submitted   2026-12-28, 09:52 p.m.
+// Technique   class-inheritance-extension
+// Time        O(1)
+// Space       O(1)
+// Insight     The Bird class inherits the walk method from the Animal class while defining its own fly and sing methods to extend functionality.
+// Interview   Before: "How do you add methods to a subclass?" After: "You define the new methods directly within the subclass body, which maintains O(1) time and space complexity for method access while leveraging existing parent class logic."
+// Pitfalls    (1) Failing to use the extends keyword prevents the Bird class from accessing the walk method defined in the Animal class.  (2) Defining the sing method outside the Bird class scope results in a compilation error.
 // ──────────────────────────────────────────────────
 
 
