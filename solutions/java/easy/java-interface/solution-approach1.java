@@ -6,13 +6,7 @@
 // Platform    HackerRank
 // Language    java
 // Status      Accepted
-// Submitted   2026-12-29, 09:40 p.m.
-// Technique   linear-scan-divisor-sum
-// Time        O(n)
-// Space       O(1)
-// Insight     The implementation iterates through all integers from one to n, accumulating the value of each integer that divides n without a remainder.
-// Interview   Before: "How would you calculate the sum of divisors for a given integer?" After: "I iterate from 1 to n, checking divisibility with the modulo operator. This O(n) approach is efficient given the constraint n ≤ 1000."
-// Pitfalls    (1) Failing to include n itself as a divisor, as the loop condition i <= n correctly accounts for the number being divisible by itself.  (2) Declaring the class as public, which violates the specific requirement that the MyCalculator class must not be public.
+// Submitted   2026-12-29, 09:41 p.m.
 // ──────────────────────────────────────────────────
 
 
