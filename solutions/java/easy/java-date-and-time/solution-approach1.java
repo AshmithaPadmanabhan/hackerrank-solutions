@@ -7,6 +7,12 @@
 // Language    java
 // Status      Accepted
 // Submitted   2026-12-29, 09:47 p.m.
+// Technique   java-calendar-api-usage
+// Time        O(1)
+// Space       O(1)
+// Insight     The implementation utilizes the Java Calendar API to map a specific date to its corresponding day of the week by adjusting the zero-indexed month field.
+// Interview   Before: "How would you determine the day of the week for a given date without manual leap year calculations?" After: "I would use the Calendar class to set the date fields, which handles leap years and calendar logic in O(1) time complexity."
+// Pitfalls    (1) Failing to subtract one from the month input, as the Calendar class uses zero-based indexing for months.  (2) Forgetting to set the locale to English, which may cause unexpected output formats in different system environments.
 // ──────────────────────────────────────────────────
 
 
